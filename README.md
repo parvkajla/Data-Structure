@@ -87,6 +87,7 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/parvkajla/Data-Structure/tree/master/0062-unique-paths) |
+| [0089-gray-code](https://github.com/parvkajla/Data-Structure/tree/master/0089-gray-code) |
 | [0263-ugly-number](https://github.com/parvkajla/Data-Structure/tree/master/0263-ugly-number) |
 | [0441-arranging-coins](https://github.com/parvkajla/Data-Structure/tree/master/0441-arranging-coins) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
@@ -109,6 +110,7 @@ Questions, Assignments, Project related to Data Structure.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/parvkajla/Data-Structure/tree/master/0089-gray-code) |
 | [0190-reverse-bits](https://github.com/parvkajla/Data-Structure/tree/master/0190-reverse-bits) |
 | [0476-number-complement](https://github.com/parvkajla/Data-Structure/tree/master/0476-number-complement) |
 | [0693-binary-number-with-alternating-bits](https://github.com/parvkajla/Data-Structure/tree/master/0693-binary-number-with-alternating-bits) |
@@ -252,6 +254,7 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/parvkajla/Data-Structure/tree/master/0052-n-queens-ii) |
+| [0089-gray-code](https://github.com/parvkajla/Data-Structure/tree/master/0089-gray-code) |
 ## Algorithm X
 |  |
 | ------- |
