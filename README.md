@@ -28,6 +28,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/parvkajla/Data-Structure/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/parvkajla/Data-Structure/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/parvkajla/Data-Structure/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
@@ -149,6 +150,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/parvkajla/Data-Structure/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/parvkajla/Data-Structure/tree/master/1254-number-of-closed-islands) |
@@ -228,6 +230,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/parvkajla/Data-Structure/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/parvkajla/Data-Structure/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/parvkajla/Data-Structure/tree/master/1254-number-of-closed-islands) |
