@@ -30,6 +30,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0904-fruit-into-baskets](https://github.com/parvkajla/Data-Structure/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/parvkajla/Data-Structure/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1248-count-number-of-nice-subarrays](https://github.com/parvkajla/Data-Structure/tree/master/1248-count-number-of-nice-subarrays) |
 | [1254-number-of-closed-islands](https://github.com/parvkajla/Data-Structure/tree/master/1254-number-of-closed-islands) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parvkajla/Data-Structure/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
@@ -67,6 +68,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
+| [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parvkajla/Data-Structure/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/parvkajla/Data-Structure/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3693-climbing-stairs-ii](https://github.com/parvkajla/Data-Structure/tree/master/3693-climbing-stairs-ii) |
@@ -148,6 +150,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/parvkajla/Data-Structure/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/parvkajla/Data-Structure/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/parvkajla/Data-Structure/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -226,6 +229,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/parvkajla/Data-Structure/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/parvkajla/Data-Structure/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/parvkajla/Data-Structure/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/parvkajla/Data-Structure/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/parvkajla/Data-Structure/tree/master/1971-find-if-path-exists-in-graph) |
