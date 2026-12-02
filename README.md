@@ -69,6 +69,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
+| [1092-shortest-common-supersequence](https://github.com/parvkajla/Data-Structure/tree/master/1092-shortest-common-supersequence) |
 | [1162-as-far-from-land-as-possible](https://github.com/parvkajla/Data-Structure/tree/master/1162-as-far-from-land-as-possible) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parvkajla/Data-Structure/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/parvkajla/Data-Structure/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
@@ -136,6 +137,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0344-reverse-string](https://github.com/parvkajla/Data-Structure/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0392-is-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/parvkajla/Data-Structure/tree/master/1092-shortest-common-supersequence) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/parvkajla/Data-Structure/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Matrix
 |  |
@@ -192,6 +194,7 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/parvkajla/Data-Structure/tree/master/1092-shortest-common-supersequence) |
 ## Minimax
 |  |
 | ------- |
