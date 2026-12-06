@@ -94,6 +94,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0062-unique-paths](https://github.com/parvkajla/Data-Structure/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/parvkajla/Data-Structure/tree/master/0089-gray-code) |
 | [0263-ugly-number](https://github.com/parvkajla/Data-Structure/tree/master/0263-ugly-number) |
+| [0390-elimination-game](https://github.com/parvkajla/Data-Structure/tree/master/0390-elimination-game) |
 | [0441-arranging-coins](https://github.com/parvkajla/Data-Structure/tree/master/0441-arranging-coins) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/parvkajla/Data-Structure/tree/master/1248-count-number-of-nice-subarrays) |
@@ -277,4 +278,8 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/parvkajla/Data-Structure/tree/master/0052-n-queens-ii) |
+## Recursion
+|  |
+| ------- |
+| [0390-elimination-game](https://github.com/parvkajla/Data-Structure/tree/master/0390-elimination-game) |
 <!---LeetCode Topics End-->
