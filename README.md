@@ -17,6 +17,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0162-find-peak-element](https://github.com/parvkajla/Data-Structure/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/parvkajla/Data-Structure/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/parvkajla/Data-Structure/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/parvkajla/Data-Structure/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/parvkajla/Data-Structure/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0300-longest-increasing-subsequence) |
@@ -93,6 +94,7 @@ Questions, Assignments, Project related to Data Structure.
 | ------- |
 | [0062-unique-paths](https://github.com/parvkajla/Data-Structure/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/parvkajla/Data-Structure/tree/master/0089-gray-code) |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/parvkajla/Data-Structure/tree/master/0263-ugly-number) |
 | [0390-elimination-game](https://github.com/parvkajla/Data-Structure/tree/master/0390-elimination-game) |
 | [0441-arranging-coins](https://github.com/parvkajla/Data-Structure/tree/master/0441-arranging-coins) |
@@ -282,4 +284,24 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0390-elimination-game](https://github.com/parvkajla/Data-Structure/tree/master/0390-elimination-game) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
