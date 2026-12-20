@@ -25,6 +25,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0463-island-perimeter](https://github.com/parvkajla/Data-Structure/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
+| [0704-binary-search](https://github.com/parvkajla/Data-Structure/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/parvkajla/Data-Structure/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/parvkajla/Data-Structure/tree/master/0733-flood-fill) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
@@ -50,6 +51,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0300-longest-increasing-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/parvkajla/Data-Structure/tree/master/0354-russian-doll-envelopes) |
 | [0441-arranging-coins](https://github.com/parvkajla/Data-Structure/tree/master/0441-arranging-coins) |
+| [0704-binary-search](https://github.com/parvkajla/Data-Structure/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/parvkajla/Data-Structure/tree/master/0713-subarray-product-less-than-k) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parvkajla/Data-Structure/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/parvkajla/Data-Structure/tree/master/2300-successful-pairs-of-spells-and-potions) |
