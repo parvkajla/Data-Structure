@@ -22,6 +22,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0213-house-robber-ii](https://github.com/parvkajla/Data-Structure/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/parvkajla/Data-Structure/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/parvkajla/Data-Structure/tree/master/0354-russian-doll-envelopes) |
 | [0463-island-perimeter](https://github.com/parvkajla/Data-Structure/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
@@ -69,6 +70,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0198-house-robber](https://github.com/parvkajla/Data-Structure/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/parvkajla/Data-Structure/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/parvkajla/Data-Structure/tree/master/0354-russian-doll-envelopes) |
 | [0392-is-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0392-is-subsequence) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
@@ -236,6 +238,7 @@ Questions, Assignments, Project related to Data Structure.
 | ------- |
 | [0130-surrounded-regions](https://github.com/parvkajla/Data-Structure/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/parvkajla/Data-Structure/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/parvkajla/Data-Structure/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
@@ -308,4 +311,12 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/parvkajla/Data-Structure/tree/master/0204-count-primes) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
