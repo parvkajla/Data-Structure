@@ -24,6 +24,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0300-longest-increasing-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/parvkajla/Data-Structure/tree/master/0354-russian-doll-envelopes) |
+| [0416-partition-equal-subset-sum](https://github.com/parvkajla/Data-Structure/tree/master/0416-partition-equal-subset-sum) |
 | [0463-island-perimeter](https://github.com/parvkajla/Data-Structure/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/parvkajla/Data-Structure/tree/master/0695-max-area-of-island) |
@@ -73,6 +74,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/parvkajla/Data-Structure/tree/master/0354-russian-doll-envelopes) |
 | [0392-is-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0392-is-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/parvkajla/Data-Structure/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/parvkajla/Data-Structure/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
 | [0877-stone-game](https://github.com/parvkajla/Data-Structure/tree/master/0877-stone-game) |
@@ -315,8 +317,13 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/parvkajla/Data-Structure/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/parvkajla/Data-Structure/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/parvkajla/Data-Structure/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
