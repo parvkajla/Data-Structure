@@ -150,6 +150,7 @@ Questions, Assignments, Project related to Data Structure.
 | [0344-reverse-string](https://github.com/parvkajla/Data-Structure/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/parvkajla/Data-Structure/tree/master/0392-is-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/parvkajla/Data-Structure/tree/master/0583-delete-operation-for-two-strings) |
+| [0796-rotate-string](https://github.com/parvkajla/Data-Structure/tree/master/0796-rotate-string) |
 | [0917-reverse-only-letters](https://github.com/parvkajla/Data-Structure/tree/master/0917-reverse-only-letters) |
 | [1092-shortest-common-supersequence](https://github.com/parvkajla/Data-Structure/tree/master/1092-shortest-common-supersequence) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/parvkajla/Data-Structure/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -328,4 +329,8 @@ Questions, Assignments, Project related to Data Structure.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/parvkajla/Data-Structure/tree/master/0416-partition-equal-subset-sum) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/parvkajla/Data-Structure/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
